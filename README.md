@@ -56,6 +56,16 @@
       </td>
       <!-- Project 2 -->
       <td align="center" width="50%" valign="top">
+        <h3 align="center">International Hospitality Ventures (PVT) LTD</h3>
+        <p align="center"><i>Professional website for IHV Travels</i></p>
+        <p align="center">
+          <a href="https://www.ihvtravels.com/">
+            <img src="https://img.shields.io/badge/Live%20Demo-FF4B2B?style=for-the-badge&logo=googlechrome&logoColor=white" height="28"/>
+          </a>
+        </p>
+      </td>
+      <!-- Project 3 -->
+      <td align="center" width="50%" valign="top">
         <h3 align="center">Steel Craft (Pvt) Ltd</h3>
         <p align="center"><i>Website for stainless-steel products company.</i></p>
         <p align="center">
