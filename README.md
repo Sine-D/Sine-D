@@ -195,4 +195,3 @@
 </p>
 
 </div>
-(mta mge project tika piliwelata podi cards wiidyt lsnnata wtena widiyt hdla denna)
