@@ -76,10 +76,17 @@
         <img src="https://img.shields.io/badge/LIVE_DEMO-FF4B2B?style=for-the-badge&logo=googlechrome&logoColor=white" />
       </a>
     </td>
-        <td width="50%" align="center" valign="top">
+    <td width="50%" align="center" valign="top">
       <h3> E Commerce Saree Website </h3>
       <p><i>Professional website for Ruvi Saree Collection</i></p>
       <a href="https://www.ruvisaree.com/">
+        <img src="https://img.shields.io/badge/LIVE_DEMO-FF4B2B?style=for-the-badge&logo=googlechrome&logoColor=white" />
+      </a>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <h3> Zero Cloud File Transfer App </h3>
+      <p><i>Web Application for no server file transfer app</i></p>
+      <a href="https://zeroocloud.vercel.app/">
         <img src="https://img.shields.io/badge/LIVE_DEMO-FF4B2B?style=for-the-badge&logo=googlechrome&logoColor=white" />
       </a>
     </td>
