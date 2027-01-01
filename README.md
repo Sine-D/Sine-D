@@ -60,13 +60,6 @@
         <img src="https://img.shields.io/badge/LIVE_DEMO-FF4B2B?style=for-the-badge&logo=googlechrome&logoColor=white" />
       </a>
     </td>
-    <td width="50%" align="center" valign="top">
-      <h3> E Commerce Saree Website </h3>
-      <p><i>Professional website for Ruvi Saree Collection</i></p>
-      <a href="https://www.ruvisaree.com/">
-        <img src="https://img.shields.io/badge/LIVE_DEMO-FF4B2B?style=for-the-badge&logo=googlechrome&logoColor=white" />
-      </a>
-    </td>
   </tr>
   <tr>
     <td width="50%" align="center" valign="top">
@@ -80,6 +73,13 @@
       <h3>💻 Zenvasoft</h3>
       <p><i>Professional website for Zenvasoft Software Company</i></p>
       <a href="https://www.zenvasoft.com/">
+        <img src="https://img.shields.io/badge/LIVE_DEMO-FF4B2B?style=for-the-badge&logo=googlechrome&logoColor=white" />
+      </a>
+    </td>
+        <td width="50%" align="center" valign="top">
+      <h3> E Commerce Saree Website </h3>
+      <p><i>Professional website for Ruvi Saree Collection</i></p>
+      <a href="https://www.ruvisaree.com/">
         <img src="https://img.shields.io/badge/LIVE_DEMO-FF4B2B?style=for-the-badge&logo=googlechrome&logoColor=white" />
       </a>
     </td>
