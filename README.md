@@ -16,7 +16,7 @@
     <td width="55%" style="vertical-align: top; text-align: left;">
       <p>👋 <b>Hi, I'm Sine!</b> I'm a passionate <b>IT Student</b> exploring the endless potential of technology.</p>
       <ul>
-        <li>🌱 Currently mastering the <b>MERN Stack</b> & <b>Java Spring Boot</b></li>
+        <li>🌱 Currently mastering the <b>Tauri (Rust)</b> & <b>AI/ML model training</b></li>
         <li>🧑‍🎓 Undergraduate at <b>SLIIT</b></li>
         <li>💬 Let's talk about <b>Java</b> or <b>Web Architecture</b></li>
         <li>📫 Reach me at: <a href="mailto:sineth1211@gmail.com">sineth1211@gmail.com</a></li>
